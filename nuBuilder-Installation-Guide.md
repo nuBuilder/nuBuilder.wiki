@@ -110,4 +110,5 @@ Read the nuBuilder Forte User Guide (see link below), join the [Forums](https://
 * [Installing nuBuilder in an LXD container](https://andyblight.wordpress.com/2020/04/10/installing-nubuilder-forte/)
 * [Installing nuBuilder on bluehost.com (1)](https://youtu.be/kyKiH4C5xK4)
 * [Installing nuBuilder on bluehost.com (2)](https://www.youtube.com/watch?v=ZKHFxlkEHik)
+* [Installation of nuBuilder through CPANEL](https://cloudydatablog.net/?p=3236)
 * [Updating nuBuilder](https://github.com/smalos/nuBuilder4-Code-Library/wiki/Updating-nuBuilder)
