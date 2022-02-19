@@ -102,7 +102,7 @@ Read the nuBuilder Forte User Guide (see link below), join the [Forums](https://
 
 * [nuBuilder Forte User Guide 1](https://sourceforge.net/projects/nubuilder/files/nuBuilderForte_UserGuide_OLD.pdf/download)
 * [nuBuilder Forte User Guide 2](https://sourceforge.net/projects/nubuilder/files/nuBuilderForte_UserGuide.pdf/download)
-* [Wiki Documentation](https://wiki.nubuilder.net/nubuilderforte/index.php/Main_Page)
+* [Wiki Documentation](https://wiki.nubuilder.cloud/)
 * [Forums](https://forums.nubuilder.com/viewforum.php?f=18)
 * [Installing nuBuilder on Windows using XAMPP](https://youtu.be/nHlmZJpv8LU)
 * [Installing nuBuilder on Windows Using WAMP](https://github.com/smalos/nuBuilder4-Code-Library/wiki/Installing-nuBuilder-on-Windows-Using-WAMP)
