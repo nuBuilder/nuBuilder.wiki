@@ -23,7 +23,11 @@ Create a new MySQL or Maria DB database:
 Using a tool like ‘phpMyAdmin’, or some other application provided by your hosting provider, create a database and assign it a user-name and password. The name of the database can be whatever you need it to be. (e.g. nubuilder4)
 (For detailed instructions, see [here](http://webvaultwiki.com.au/Default.aspx?Page=Create-Mysql-Database-User-Phpmyadmin&NS=&AspxAutoDetectCookieSupport=1))
 
-**4. Settings in nuconfig**
+**4. Rename nuconfig-sample.php**
+
+Make a copy of the nuconfig-sample.php file and save the new file as nuconfig.php
+
+**5. Settings in nuconfig.php**
 
 Update the following variables in nuconfig.php:
 
@@ -43,12 +47,10 @@ $nuConfigDBUser                 = "root";           //-- Database username
 $nuConfigDBPassword             = "";               //-- Database password
 $nuConfigDBGlobeadminUsername   = "globeadmin";     //-- globeadmin username
 $nuConfigDBGlobeadminPassword   = "notpassword";    //-- globeadmin password
-$nuConfigTitle                  = "nuBuilder 4";    //-- String Will be displayed in the browser's tab title
-$nuConfigIsDemo                 = false;            //-- Demo modus
 ```
 As a best practice, please create a new MySQL user and do not use root!
  
-**5. (Optional) Settings under Linux (sometimes also under Windows)**
+**6. (Optional) Settings under Linux (sometimes also under Windows)**
 
 Edit the file */etc/alternatives/my.cnf* and add this configuration at the bottom:
 
@@ -68,14 +70,14 @@ sql-mode=NO_ENGINE_SUBSTITUTION
 quick
 ```
 
-**6. Log in**
+**7. Log in**
 
-After you have completed these steps you should be able to go to a url that will look something like the following:
+After you have completed these steps you should be able to go to a URL that will look something like the following:
 http://yoursitename.com/nubuilder4/index.php
 
 Log in using globeadmin as the user-name and the password you specified.
 
-**7.  Setup inside nuBuilder**
+**8.  Setup inside nuBuilder**
 
 Click the Setup Button on the Setup Tab of the Home Form to edit the following...
 
@@ -88,13 +90,18 @@ Click the Setup Button on the Setup Tab of the Home Form to edit the following..
 **Header**
 The Header is placed in the HTML5 header of nuBuilder Forte and can be used for adding...
 
-* Javascript libraries
-* Javascript functions
+* JavaScript libraries
+* JavaScript functions
 * Style Sheets
+
+**Style**
 * CSS Styles
 
+**Settings**
 
-**8.  Next steps**
+Various configuration settings
+
+**9.  Next steps**
 
 Read the nuBuilder Forte User Guide (see link below), join the [Forums](https://forums.nubuilder.com/) to search for answers or ask questions.
 
