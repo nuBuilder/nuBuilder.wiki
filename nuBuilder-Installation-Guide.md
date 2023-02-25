@@ -1,6 +1,6 @@
 **nuBuilder requirements**
 
-In order to run nuBuilder, you will need to have MySQL (Version 5.5 and newer) or MariaDB installed, along with a web server (e.g. Apache or Nginx) that supports PHP (Version 7.1 and newer)
+In order to run nuBuilder, you will need to have MySQL 5.7 (or greater) OR MariaDB 10.3 (or greater) installed, along with a web server (e.g. Apache or Nginx) that supports PHP (Version 7.0.33 and newer)
 
 Advice:
 With the help of a local server (one that is hosted on your own machine or local computer), you can test your website as many times you want before updating it to the web server. It saves your time as well as it is easy to use. There are packages for different platforms, e.g:
