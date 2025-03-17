@@ -10,11 +10,11 @@ If you would like your nuBuilder site to send emails, you will also need access 
 
 **1. Download**
 
-Download the nuBuilder 4 files from either [Github](https://github.com/nuBuilder/nuBuilder-4.5) or [Sourceforge](https://sourceforge.net/projects/nubuilder/files/latest/download).
+Download the nuBuilder files from either [Github](https://github.com/nuBuilder/nuBuilder) or [Sourceforge](https://sourceforge.net/projects/nubuilder/files/latest/download).
 
 **2. Unpack**
 
-Unpack the files into a directory on your server. E.g _\nubuilder4_
+Unpack the files into a directory on your server. E.g _\nubuilder_
 
 **3. Create a database**
 
