@@ -1,89 +1,126 @@
-# JavaScript
+## Table of Contents
 
-**JavaScript Syntax Validator:**
-Checks for mistakes and errors: https://esprima.org/demo/validate.html
+- [JavaScript](#javascript)
+- [jQuery](#jquery)
+- [PHP](#php)
+- [SQL](#sql)
+- [HTML](#html)
+- [CSS](#css)
+- [Miscellaneous](#miscellaneous)
 
-**JavaScript Beautifier**
-This JavaScript code beautifier, cleaner tool allows you to tidy and optimize your code: 
-https://html-cleaner.com/js/ or https://beautifier.io/
+---
 
-**JavaScript Online Compiler**
-https://rextester.com/l/js_online_compiler
+## JavaScript
 
-**W3Schools**
-It is an educational website for learning web technologies online.
-https://www.w3schools.com/
+- **Syntax Validator**  
+  Quickly catch errors and typos in your JS code.  
+  🔗 https://esprima.org/demo/validate.html
 
-**JavaScript CheatSheet**
-https://htmlcheatsheet.com/js/
+- **Beautifier & Cleaner**  
+  Tidy, format and optimize your JavaScript for readability.  
+  🔗 https://beautifier.io/  
+  🔗 https://html-cleaner.com/js/
 
-**JavaScript Compression**
-https://jscompress.com/
+- **Online Compiler**  
+  Compile and run JavaScript snippets in your browser.  
+  🔗 https://rextester.com/l/js_online_compiler
 
-# jQuery
+- **Cheat Sheet**  
+  Handy reference for core JS syntax, functions, and patterns.  
+  🔗 https://htmlcheatsheet.com/js/
 
-**jQuery CheatSheet**
-List of common jQuery selectors etc.
-https://htmlcheatsheet.com/jquery/
+- **Compression**  
+  Minify and compress your scripts to reduce file size.  
+  🔗 https://jscompress.com/
 
-**jQuery Documentation**
-https://api.jquery.com/
+- **Tutorials & Reference**  
+  Comprehensive learning resources, examples, and documentation.  
+  🔗 https://www.w3schools.com/js/
 
-**CSS to jQuery Converter**
-http://www.beansoup.de/csstoscript.php
+---
 
-# PHP
+## jQuery
 
-**PHP Code Checker**
-This free service performs a line-by-line analysis for common mistakes and errors in your PHP syntax and will not execute or save your code: https://phpcodechecker.com/
+- **Cheat Sheet**  
+  Quick list of selectors, methods, and event handlers.  
+  🔗 https://htmlcheatsheet.com/jquery/
 
-**PHP Sandbox**
-Test your PHP code with this code tester: http://sandbox.onlinephpfunctions.com/
+- **Official Documentation**  
+  API reference for every jQuery method and utility.  
+  🔗 https://api.jquery.com/
 
-**PHP Beautifier**
-Beautify dirty, ugly PHP code using Online PHP Beautifier and make your PHP code more readable. It gives the PHP code proper indentation with spaces or tabs. It also supports various indentation styles such as K&R style, Allman style, Whitesmiths style and GNU style: http://beautifytools.com/php-beautifier.php
+- **CSS → jQuery Converter**  
+  Convert your CSS selectors into jQuery script calls.  
+  🔗 http://www.beansoup.de/csstoscript.php
 
-**Official PHP documentation**
-https://www.php.net/manual/en/index.php
+---
 
-**PHP: The Right Way** tells you all the programming standards that might not be obvious to new developers.
-https://phptherightway.com/
+## PHP
 
-# SQL
+- **Syntax Checker**  
+  Scan your PHP code for syntax errors without execution.  
+  🔗 https://phpcodechecker.com/
 
-**SQL Syntax Check Validator**
-https://www.eversql.com/sql-syntax-check-validator/
+- **Sandbox & Tester**  
+  Run PHP snippets online and inspect output.  
+  🔗 http://sandbox.onlinephpfunctions.com/
 
-**SQL Formater**
-https://sqlformat.org/
+- **Beautifier**  
+  Auto-indent and clean up messy PHP code in multiple styles.  
+  🔗 http://beautifytools.com/php-beautifier.php
 
-# HTML
+- **Official Manual**  
+  In-depth documentation for every PHP function and feature.  
+  🔗 https://www.php.net/manual/en/index.php
 
-**HTML Formater**
-Format your HTML, XML, CSS, JavaScript, PHP and JSON code in a few easy steps.
-https://webformatter.com/html
+- **PHP: The Right Way**  
+  Best practices, coding standards, and modern PHP recommendations.  
+  🔗 https://phptherightway.com/
 
-**HTML Editor**
-https://html-online.com/editor/
+---
 
-**HTML Colors**
-Get HTML color codes, Hex color codes, RGB and HSL values with our color picker, color chart and HTML color names
-https://htmlcolorcodes.com/
+## SQL
 
-# CSS
+- **Syntax Validator**  
+  Check SQL queries for syntax mistakes before hitting the database.  
+  🔗 https://www.eversql.com/sql-syntax-check-validator/
 
-**CSS Minifier**
-CSS Minifier/Compressor
-https://cssminifier.com/
+- **Formatter**  
+  Beautify and indent your SQL for better readability.  
+  🔗 https://sqlformat.org/
 
-# Miscellaneous
+---
 
-**Regular Expression Tester**
-https://regex101.com/
+## HTML
 
-**Font Awesome Icons** 
-Editing Useful resources for nuBuilder developers
+- **Formatter**  
+  Clean up and indent HTML, XML, CSS, JS, PHP, and JSON.  
+  🔗 https://webformatter.com/html
 
-**HTML color codes**
-Find that perfect color with our color picker and discover beautiful color harmonies, tints, shades and tones 
-https://htmlcolorcodes.com/
+- **Online Editor**  
+  WYSIWYG and code-view editor for rapid HTML prototyping.  
+  🔗 https://html-online.com/editor/
+
+- **Color Picker & Codes**  
+  Browse names, HEX, RGB and HSL values; generate palettes.  
+  🔗 https://htmlcolorcodes.com/
+
+---
+
+## CSS
+
+- **Minifier / Compressor**  
+  Strip out whitespace and comments to shrink your .css files.  
+  🔗 https://cssminifier.com/
+
+---
+
+## Miscellaneous
+
+- **Regular Expression Tester**  
+  Build, test and debug regexes with real-time explanations.  
+  🔗 https://regex101.com/
+
+- **Font Awesome**  
+  A comprehensive toolkit of vector icons and social logos.  
+  🔗 https://fontawesome.com/
