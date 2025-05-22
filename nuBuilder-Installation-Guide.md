@@ -1,52 +1,62 @@
-**nuBuilder requirements**
+# nuBuilder Requirements
 
-In order to run nuBuilder, you will need to have MySQL 5.7 (or greater) OR MariaDB 10.3 (or greater) installed, along with a web server (e.g. Apache or Nginx) that supports PHP (Version 7.0.33 and newer)
+To run nuBuilder, you need the following:
 
-Advice:
-With the help of a local server (one that is hosted on your own machine or local computer), you can test your website as many times you want before updating it to the web server. It saves your time as well as it is easy to use. There are packages for different platforms, e.g:
-[XAMPP](https://www.apachefriends.org/index.html), [WAMP](https://www.wampserver.com/en/), [LAMP](https://en.wikipedia.org/wiki/LAMP_(software_bundle)), [MAMP](https://en.wikipedia.org/wiki/MAMP), [Uniform Server](https://www.uniformserver.com/) etc.
+* **Database:** MySQL 5.7 (or greater) OR MariaDB 10.3 (or greater)
+* **Web Server:** Apache, Nginx, or any other web server that supports PHP.
+* **PHP:** Version 7.0.33 or newer.
 
-If you would like your nuBuilder site to send emails, you will also need access to an SMTP server. 
+> **Advice:**
+> Using a local server (hosted on your own machine) allows you to test your website thoroughly before deploying it to a live web server. This saves time and simplifies the development process. Popular packages for different platforms include:
+> * [XAMPP](https://www.apachefriends.org/index.html)
+> * [WAMP](https://www.wampserver.com/en/)
+> * [LAMP](https://en.wikipedia.org/wiki/LAMP_(software_bundle))
+> * [MAMP](https://en.wikipedia.org/wiki/MAMP)
+> * [Uniform Server](https://www.uniformserver.com/)
 
-**1. Download**
+If you intend for your nuBuilder site to send emails, you will also need access to an SMTP server.
 
-Download the nuBuilder files from either [Github](https://github.com/nuBuilder/nuBuilder) or [Sourceforge](https://sourceforge.net/projects/nubuilder/files/latest/download).
+---
 
-**2. Unpack**
+## Installation Steps
 
-Unpack the files into a directory on your server. E.g _\nubuilder_
+### 1. Download nuBuilder
+Download the nuBuilder files from one of the following sources:
+* [GitHub](https://github.com/nuBuilder/nuBuilder)
+* [Sourceforge](https://sourceforge.net/projects/nubuilder/files/latest/download)
 
-**3. Create a database**
+### 2. Unpack Files
+Unpack the downloaded files into a directory on your server (e.g., `your-web-root/nubuilder`).
 
-Create a new MySQL or Maria DB database:
+### 3. Create a Database
+Create a new MySQL or MariaDB database.
 
-Using a tool like ‘phpMyAdmin’, or some other application provided by your hosting provider, create a database and assign it a user-name and password. The name of the database can be whatever you need it to be. (e.g. nubuilder4)
-(For detailed instructions, see [here](http://webvaultwiki.com.au/Default.aspx?Page=Create-Mysql-Database-User-Phpmyadmin&NS=&AspxAutoDetectCookieSupport=1))
+* Use a tool like `phpMyAdmin` or another application provided by your hosting provider.
+* Assign a name, username, and password to the database. The database name can be anything (e.g., `nubuilder4`).
+* For detailed instructions, you can refer to guides like [Create MySQL Database & User via phpMyAdmin](http://webvaultwiki.com.au/Default.aspx?Page=Create-Mysql-Database-User-Phpmyadmin&NS=&AspxAutoDetectCookieSupport=1).
 
-**4. Rename nuconfig-sample.php**
+### 4. Configure `nuconfig.php`
+   a. In your nuBuilder directory, find the file `nuconfig-sample.php`.
+   b. Make a copy of this file and rename the copy to `nuconfig.php`.
 
-Make a copy of the nuconfig-sample.php file and save the new file as nuconfig.php
+### 5. Update Settings in `nuconfig.php`
+Edit `nuconfig.php` and update the following database connection variables:
 
-**5. Settings in nuconfig.php**
+* `nuConfigDBHost`: The hostname or IP address of your database server (e.g., `"127.0.0.1"` or `"localhost"`).
+* `nuConfigDBName`: The name of the database you created (e.g., `"nubuilder4"`).
+* `nuConfigDBUser`: The username for accessing the database (e.g., `"root"`).
+* `nuConfigDBPassword`: The password for the database user.
+* `nuConfigDBGlobeadminUsername`: The desired username for the nuBuilder super administrator (e.g., `"globeadmin"`).
+* `nuConfigDBGlobeadminPassword`: The password for the nuBuilder super administrator.
 
-Update the following variables in nuconfig.php:
-
-* nuConfigDBHost
-* nuConfigDBName
-* nuConfigDBUser
-* nuConfigDBPassword
-* nuConfigDBGlobeadminUsername 
-* nuConfigDBGlobeadminPassword 
-
-e.g.
-
-```
-$nuConfigDBHost                 = "127.0.0.1";      //-- Use an IP address or server name e.g., 127.0.0.1  or  localhost
-$nuConfigDBName                 = "nubuilder4";     //-- Database name
-$nuConfigDBUser                 = "root";           //-- Database username
-$nuConfigDBPassword             = "";               //-- Database password
-$nuConfigDBGlobeadminUsername   = "globeadmin";     //-- globeadmin username
-$nuConfigDBGlobeadminPassword   = "notpassword";    //-- globeadmin password
+**Example:**
+```php
+$nuConfigDBHost                = "127.0.0.1";    // -- Use an IP address or server name e.g., 127.0.0.1 or localhost
+$nuConfigDBName                = "nubuilder4";   // -- Database name
+$nuConfigDBUser                = "your_db_user"; // -- Database username
+$nuConfigDBPassword            = "your_db_password"; // -- Database password
+$nuConfigDBGlobeadminUsername  = "globeadmin";   // -- globeadmin username
+$nuConfigDBGlobeadminPassword  = "notpassword";  // -- globeadmin password
 ```
 As a best practice, please create a new MySQL user and do not use root!
  
